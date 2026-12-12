@@ -2,6 +2,8 @@
 
 An interactive Power BI report built with the Sample Superstore dataset. It explores sales, profit, customer segments, products, regions, returns, and shipping across 2016–2019.
 
+![Executive Overview dashboard preview](dashboard-preview.jpg)
+
 ## Project overview
 
 The report has two pages designed for interactive analysis.
@@ -16,6 +18,8 @@ The report has two pages designed for interactive analysis.
 - Quantity sold, order count, loss-making order count, and loss-order rate.
 - Product performance by category and region, profitability group, returns, and shipping mode.
 
+![Product Analytics dashboard preview](product-analytics-preview.jpg)
+
 ## Dataset
 
 The original Excel workbook contains three sheets: **Orders**, **People**, and **Returns**. Orders includes order and ship dates, ship mode, customer and segment, geography, product category and sub-category, sales, quantity, discount, and profit. People maps regional managers, while Returns records returned orders.
@@ -28,6 +32,7 @@ The report was built in Power BI after data cleaning, as part of the project wor
 
 - [Dashboard and Final.pbix](Dashboard%20and%20Final.pbix) — interactive Power BI report.
 - [Sample - Superstore 2019.xls](Sample%20-%20Superstore%202019.xls) — original source workbook.
+- dashboard-preview.jpg and product-analytics-preview.jpg — screenshots extracted from the supplied walkthrough video.
 
 ## How to view
 
