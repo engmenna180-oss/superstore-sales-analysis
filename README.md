@@ -4,32 +4,31 @@ An interactive Power BI report built with the Sample Superstore dataset. It expl
 
 ## Project overview
 
-The report has two pages:
+The report has two pages designed for interactive analysis.
 
 ### Executive Overview
-- KPI cards for Total Sales, Total Profit, Profit Margin, Running Total, Annual Growth, and Previous Sales.
-- Sales trend across time, with filters for year, customer segment, and region.
+- KPI cards for total sales, total profit, profit margin, running total, annual growth, and previous sales.
+- Sales trend over time, with year, customer segment, and region filters.
 - Sales by US state, profit by segment, and sales by person.
 
 ### Product Analytics
 - Category and sub-category sales, profit, and profit margin.
-- Quantity sold, total orders, loss-making order count, and loss-order rate.
-- Product performance by category and region, profitability grouping, returned orders, and shipping mode.
+- Quantity sold, order count, loss-making order count, and loss-order rate.
+- Product performance by category and region, profitability group, returns, and shipping mode.
 
 ## Dataset
 
-The supplied Excel workbook contains three sheets: **Orders**, **People**, and **Returns**. Orders includes order and ship dates, ship mode, customer and segment, geography, product category and sub-category, sales, quantity, discount, and profit. People maps regional managers; Returns records returned orders.
+The original Excel workbook contains three sheets: **Orders**, **People**, and **Returns**. Orders includes order and ship dates, ship mode, customer and segment, geography, product category and sub-category, sales, quantity, discount, and profit. People maps regional managers, while Returns records returned orders.
 
 ## Data preparation and analysis
 
-The PBIX contains the report model and measures used in the visuals, including sales, profit, profit margin, running total, annual growth, previous sales, and loss-order metrics. The dashboard is designed for interactive exploration using its year, region, segment, category, sub-category, and shipping filters. The exact Power Query cleanup steps are not documented here because they cannot be confirmed from the report layout alone.
+The report was built in Power BI after data cleaning, as part of the project workflow. Its model and measures support sales, profit, profit margin, running total, annual growth, previous sales, and loss-order analysis. The dashboard filters let viewers explore performance by year, region, segment, category, sub-category, and shipping mode. The exact step-by-step Power Query transformations were not included in the supplied project materials, so they are not claimed here.
 
 ## Project files
 
-- **Superstore-Sales-Dashboard.pbix** — interactive Power BI report.
-- **Sample-Superstore-2019.xls** — source Excel workbook.
-- **dashboard-preview.jpg** and **product-analytics-preview.jpg** — screenshots taken from the supplied walkthrough video.
+- [Dashboard and Final.pbix](Dashboard%20and%20Final.pbix) — interactive Power BI report.
+- [Sample - Superstore 2019.xls](Sample%20-%20Superstore%202019.xls) — original source workbook.
 
-## How to open
+## How to view
 
-Download the PBIX file and open it in Power BI Desktop. Use the report's filters and page navigation to explore the dataset.
+Download the PBIX file and open it in Power BI Desktop. Use the page navigation and filters to explore the report. The Excel workbook is included so the source tables can be reviewed alongside the dashboard.
